@@ -1,0 +1,25 @@
+# Luxury-Fashion-Analytics
+Repository for the Luxury Fashion Market Analytics project (ESSEC Certificate in Strategic Business Analytics).
+
+## Contents
+- `report/` : LaTeX project (main.tex) for the university-style report.
+- `code/` : Sample Python scripts to build Market Mood Index and a churn model.
+- `data/` : Synthetic datasets used to generate visualizations and for quick testing.
+- `images/` : Generated charts used as placeholders in the LaTeX report.
+- `appendix/` : Supplementary materials, code snippets and outputs included in the report appendices.
+
+## Quick start
+1. Install Python dependencies (recommended in a virtualenv):
+```bash
+pip install -r requirements.txt
+```
+2. Generate visuals and synthetic data (optional - pre-generated files included):
+```bash
+python code/generate_visuals.py
+```
+3. Compile the LaTeX report:
+- Use Overleaf or a local TeX distribution. Main entry: `report/main.tex`
+
+## Notes
+- This repo contains synthetic data and sample scripts for demonstration and educational purposes.
+- Replace placeholder CSVs and images with your real datasets and analytic outputs when available.
