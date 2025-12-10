@@ -1,0 +1,17 @@
+
+\chapter*{Appendix A: Sample Code}
+\addcontentsline{toc}{chapter}{Appendix A: Sample Code}
+
+\section*{index\_builder.py (excerpt)}
+\begin{verbatim}
+# (excerpt) normalize signals and build index
+norm = (df[signals] - df[signals].mean())/df[signals].std()
+df['market_mood_index'] = norm.mean(axis=1)
+\end{verbatim}
+
+\section*{churn\_model.py (excerpt)}
+\begin{verbatim}
+# (excerpt) simple RandomForest churn model
+model = RandomForestClassifier(n_estimators=200, random_state=42)
+model.fit(X_train, y_train)
+\end{verbatim}
